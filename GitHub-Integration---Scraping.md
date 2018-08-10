@@ -28,3 +28,4 @@ This command, from a high level, does the following:
             - The user's name
             - The URL at which this user can be located on GitHub
 3. Transforms the retrieved data from the GitHub API into different Django models, and saves them to the database.
+    - Note that when retrieving repositories, another call to the GitHub v3 API is made to get [repository contributors](https://developer.github.com/v3/repos/#list-contributors). These are the people who have made actual changes to the GitHub repository.
